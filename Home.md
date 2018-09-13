@@ -1,5 +1,6 @@
 # QC RF Pehamed Module
-## Abstract
+
+## Summary
 This module analyses RF images with a Pehamed Alpha phantom. Analysis comprises XRay Edges, Bar Pattern, Cu steps, Low contrast, Uniformity. This module was build starting from the CR_Pehamed_Wellhofer module, so most information given for CR_Pehamed_Wellhofer also applies to this module.
 
 The results of the QC are strongly dependent on the acquisition protocol used.
@@ -8,10 +9,12 @@ The results of the QC are strongly dependent on the acquisition protocol used.
 Released. The code needs a cleanup.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
